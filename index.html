@@ -3,27 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Chill App</title>
+    <link rel="stylesheet" href="authentication.css">
+    <title>Login-Chill App</title>
+    <link rel="shortcut icon" href="images/logo-chill.png" type="image/x-icon">
 </head>
 <body>
-    <div class="container">
-        <div class="title">Login</div>
-        <form action="#">
-            <div class="user-details">
-                <div class="input-box">
-                    <span class="details">Username</span>
-                    <input type="text" placeholder="Masukkan username" required>
-                </div>
-                <div class="input-box">
-                    <span class="details">Kata Sandi</span>
-                    <input type="text" placeholder="Masukkan kata sandi" required>
-                </div>
+    <main class="login-container">
+        <div class="login-card">
+            <img src="images/chill-app-icon.png" alt="chill-app-icon" id="logo">
+            <div class="login-card-title">
+                <h1>Masuk</h1>
+                <p>Selamat datang kembali!</p>
             </div>
-            <div class="button">
-                <input type="submit" value="Masuk">
-            </div>
-        </form>
-    </div>
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" name="username" id="username" placeholder="Masukkan username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Kata Sandi</label>
+                    <input type="password" name="password" id="password" placeholder="Masukkan kata sandi" required>
+                    <img src="images/eye-off-icon.png" alt="">
+                </div>
+                <div class="login-card-additional-action">
+                    <p>Belum punya akun? <a href="home.html">Daftar</a></p>
+                    <a href="#">Lupa kata sandi?</a>
+                </div>
+                <div class="login-card-action">
+                    <button type="submit" class="login-button">Masuk</button>
+                    <p>atau</p>
+                    <button type="button" class="google-login-btn">
+                        <img src="images/google.png" alt="">
+                        <p>Masuk dengan Google</p>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </main>
 </body>
 </html>

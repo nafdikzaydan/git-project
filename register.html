@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="register.css">
+    <title>Login-Chill App</title>
+    <link rel="shortcut icon" href="images/logo-chill.png" type="image/x-icon">
+</head>
+<body>
+    <main class="login-container">
+        <div class="login-card">
+            <img src="images/chill-app-icon.png" alt="chill-app-icon" id="logo">
+            <div class="login-card-title">
+                <h1>Masuk</h1>
+                <p>Selamat datang kembali!</p>
+            </div>
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" name="username" id="username" placeholder="Masukkan username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Kata Sandi</label>
+                    <input type="password" name="password" id="password" placeholder="Masukkan kata sandi" required>
+                    <img src="images/eye-off-icon.png" alt="">
+                </div>
+                <div class="form-group">
+                    <label for="confirm-password">Konfirmasi Kata Sandi</label>
+                    <input type="password" name="confirm-password" id="confirm-password" placeholder="Konfirmasi kata sandi" required>
+                    <img src="images/eye-off-icon.png" alt="">
+                </div>
+                <div class="login-card-additional-action">
+                    <p>Sudah punya akun? <a href="index.html">Masuk</a></p>
+                </div>
+                <div class="login-card-action">
+                    <button type="submit" class="login-button">Masuk</button>
+                    <p>atau</p>
+                    <button type="button" class="google-login-btn">
+                        <img src="images/google.png" alt="">
+                        <p>Masuk dengan Google</p>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
